@@ -73,3 +73,12 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Accidentally copied Unity Library inside Assets
+/[Aa]ssets/[Ll]ibrary/
+/[Aa]ssets/[Ll]ibrary.meta
+
+# Additional IDE and OS generated files
+.idea/
+.DS_Store
+Thumbs.db
